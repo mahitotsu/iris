@@ -1,0 +1,25 @@
+{
+  "name": "iris",
+  "version": "0.1.0",
+  "description": "長くなった会話を区切り、新しい会話へ引き継ぐ。会話の大きさをフックで測り、作業の区切りで、引き継ぎのファイルと新しい会話を開くボタンを用意する。",
+  "author": {
+    "name": "akring"
+  },
+  "license": "MIT",
+  "keywords": [
+    "context",
+    "handoff",
+    "hooks",
+    "session",
+    "tokens"
+  ],
+  "userConfig": {
+    "limit_tokens": {
+      "type": "number",
+      "title": "会話の大きさの目安（トークン）",
+      "description": "会話がこの大きさを超えると、作業の区切りで、新しい会話への切り替えを提案する",
+      "default": 100000,
+      "min": 1
+    }
+  }
+}

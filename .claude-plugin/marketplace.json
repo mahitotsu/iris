@@ -1,0 +1,14 @@
+{
+  "name": "iris",
+  "description": "長い会話を区切り、新しい会話へ引き継ぐプラグイン",
+  "owner": {
+    "name": "akring"
+  },
+  "plugins": [
+    {
+      "name": "iris",
+      "source": "./",
+      "description": "会話の大きさを測るフックと、引き継ぎを作って新しい会話へ渡す手順（スキル switch-session）"
+    }
+  ]
+}

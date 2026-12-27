@@ -1,0 +1,17 @@
+{
+  "description": "会話の大きさを測り、目安を超えたら AI に知らせる",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/context-size.ts"],
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
