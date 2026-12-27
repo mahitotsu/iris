@@ -5,7 +5,7 @@ Iris は、長くなった会話を新しい会話へ引き継ぐ Claude Code �
 ## 更新先
 | 変えること | 更新先 |
 |---|---|
-| 引き継ぎの手順、ファイルの決まり | [skills/switch-session/SKILL.md](skills/switch-session/SKILL.md) |
+| 引き継ぎの手順、引き継ぎの文に書くこと | [skills/switch-session/SKILL.md](skills/switch-session/SKILL.md) |
 | 大きさの測り方 | `scripts/transcript.ts` |
 | 知らせる条件と文、目安の既定値 | `scripts/context-size.ts`。既定値は `.claude-plugin/plugin.json` にもあるので、両方を直す |
 | 設計の判断と理由 | [docs/design-decisions.md](docs/design-decisions.md) |
