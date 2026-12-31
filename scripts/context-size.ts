@@ -18,7 +18,8 @@ try {
     const additionalContext =
       `この会話は ${tokens.toLocaleString('en-US')} トークンある（目安は ${limit.toLocaleString('en-US')}）。` +
       '今回の依頼に答え終えた時点で作業の区切りなら、スキル iris:switch-session を読み込み、' +
-      '新しい会話への切り替えを準備して提案する。途中なら何も言わずに続ける。';
+      '新しい会話への切り替えを準備して提案する。ボタンや引き継ぎの文は、依頼への答えをすべて書き終えたあと、最後に出す。' +
+      '途中なら何も言わずに続ける。';
     console.log(JSON.stringify({ hookSpecificOutput: { hookEventName: 'UserPromptSubmit', additionalContext } }));
   }
 } catch {

@@ -1,5 +1,5 @@
 {
-  "description": "会話の大きさを測り、目安を超えたら AI に知らせる",
+  "description": "会話の大きさを測り、目安を超えたら AI に知らせる。答えが終わったあとに、ボタンを出させる",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -8,6 +8,18 @@
             "type": "command",
             "command": "node",
             "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/context-size.ts"],
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/show-button.ts"],
             "timeout": 5
           }
         ]

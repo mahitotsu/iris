@@ -28,7 +28,7 @@ claude plugin install iris@iris
 既定は 10 万トークン。変えるときは、Claude Code で `/plugin configure iris` を実行し、`limit_tokens` に値を入れる。小さくすると早めに提案される。
 
 ## ファイルを作らず、外部にも送らない
-引き継ぎは会話の中だけにあり、ファイルには保存しない。読み直すときは、元の会話を開く。会話の大きさを測るフックも、会話の記録を読むだけで、外部には何も送らない。
+引き継ぎは会話の中だけにあり、ファイルには保存しない。読み直すときは、元の会話を開く。フックも、会話の記録と最後の答えを読むだけで、外部には何も送らない。
 
 ## 知っておくこと
 - 区切りかどうかは AI が判断する。提案が遅れることも、出ないこともある。そのときは「引き継ぎを作って」と頼む。
@@ -39,7 +39,7 @@ claude plugin install iris@iris
 | 場所 | 中身 |
 |---|---|
 | [skills/switch-session/SKILL.md](skills/switch-session/SKILL.md) | 引き継ぎを作り、新しい会話へ渡す手順 |
-| `hooks/`、`scripts/` | 会話の大きさを測るフック |
+| `hooks/`、`scripts/` | 会話の大きさを測るフックと、答えのあとにボタンを出させるフック |
 | `test/` | フックのテスト |
 | [docs/design-decisions.md](docs/design-decisions.md) | 設計の判断と理由 |
 | `.claude-plugin/` | プラグインの定義と、マーケットプレイスの定義 |
